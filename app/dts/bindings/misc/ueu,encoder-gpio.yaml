@@ -1,0 +1,10 @@
+description: GPIO channel of a quadrature encoder
+
+compatible: "ueu,encoder-gpio"
+
+include: base.yaml
+
+properties:
+  gpios:
+    type: phandle-array
+    required: true

@@ -1,0 +1,19 @@
+description: SPI channel of a PAW3395DM sensor
+
+compatible: "pixelart,paw3395dm"
+
+include: spi-device.yaml
+
+
+properties:
+  reg:
+    required: true
+  spi-max-frequency:
+    required: true
+
+  nreset-gpios:
+    type: phandle-array
+    description: NRESET GPIO pin
+  motion-gpios:
+    type: phandle-array
+    description: NRESET GPIO pin

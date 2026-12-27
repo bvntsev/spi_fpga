@@ -1,0 +1,18 @@
+identifier: NiceNano/nnv2
+name: nnv2
+vendor: NiceNano
+type: mcu
+arch: arm
+ram: 256
+flash: 1024
+toolchain:
+  - zephyr
+supported:
+  - usb_device
+  - usbd
+  # - ble
+  - gpio
+  # - watchdog
+  # - ieee802154
+  # - netif:openthread
+vendor: nordic

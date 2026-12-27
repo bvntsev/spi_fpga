@@ -1,0 +1,10 @@
+description: GPIO channel of a slide switch
+
+compatible: "ueu,slide-switch-gpio"
+
+include: base.yaml
+
+properties:
+  gpios:
+    type: phandle-array
+    required: true

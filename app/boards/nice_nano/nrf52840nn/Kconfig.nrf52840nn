@@ -1,0 +1,2 @@
+config BOARD_NRF52840NN
+	select SOC_NRF52840_QIAA

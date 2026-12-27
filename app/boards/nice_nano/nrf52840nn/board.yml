@@ -1,0 +1,5 @@
+board:
+  extend: nice_nano
+  variants:
+    - name: mouse_viii
+      qualifier: nrf52840

@@ -1,0 +1,9 @@
+
+
+*.vcd
+*.asc
+*.bin
+*.json
+*.rpt
+*.nplog
+*.yslog

@@ -1,0 +1,16 @@
+identifier: nrf52840nn/nrf52840
+name: nice!nano v2
+vendor: nice_nano
+type: mcu
+arch: arm
+ram: 256
+flash: 1024
+toolchain:
+  - zephyr
+supported:
+  - usb_device
+  # - ble
+  - gpio
+  # - watchdog
+  # - ieee802154
+  # - netif:openthread

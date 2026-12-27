@@ -1,0 +1,3 @@
+
+config BOARD_NNV2_NRF52840
+    select BOARD_EARLY_INIT_HOOK

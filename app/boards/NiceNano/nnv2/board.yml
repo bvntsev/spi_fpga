@@ -1,0 +1,6 @@
+board:
+  name: nnv2
+  full_name: NiceNano v2
+  vendor: NiceNano
+  socs:
+  - name: nrf52840

@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "/home/bvntsev/Projects/spi_fpga/app",
+    "nrf-connect.applications": [
+        "${workspaceFolder}/"
+    ]
+}

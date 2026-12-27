@@ -1,0 +1,17 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "C_Cpp.default.configurationProvider": "nordic-semiconductor.nrf-connect",
+		"C_Cpp.default.compileCommands": "${workspaceFolder}/build/app/compile_commands.json",
+        "C_Cpp.default.intelliSenseMode": "linux-clang-x64",
+        "C_Cpp.default.cStandard": "c17",
+        "C_Cpp.default.cppStandard": "c++17",
+        "nrf-connect.applications": [
+            "${workspaceFolder}/app/"
+        ]
+    }
+}
